@@ -1,5 +1,16 @@
-# Welcome to our Lifelog Project!
-## Postgraduate in Data Science and Big Data (UB 2016-2017)
+# Lifelog project
+## Advancing the state-of-the-art research in lifelogging as an application of information retrieval
+### Postgraduate in Data Science and Big Data (UB 2016-2017)
+
+Project to study and predict human activities related to lifelog data, developed by:
+
+- Manuel Forcales
+- Aleix Llenas
+- Núria Pujol
+- Aneta Marcinkowska
+- Albert Comellas
+
+Supervised by Dr. Petia Radeva.
 
 # 1. Introduction
 Lifelogging represents a social phenomenon whereby individuals can record their own daily lives in varying amounts of detail and for a variety of purposes. Lifelogging began with the idea of some sort of wearable gadget that automatically records data from you: pictures, location, blood pressure, temperature, feelings, activities… It has evolved since the first prototype, back in the 90s, and now technology enables and boosts the process and can provide meaningful insights about all the data recorded. 
