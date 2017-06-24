@@ -1,6 +1,5 @@
-# Lifelog project
-## Advancing the state-of-the-art research in lifelogging as an application of information retrieval
-### Postgraduate in Data Science and Big Data (UB 2016-2017)
+# Advancing the state-of-the-art research in lifelogging as an application of information retrieval
+## Postgraduate in Data Science and Big Data (UB 2016-2017)
 
 Project to study and predict human activities related to lifelog data, developed by:
 
