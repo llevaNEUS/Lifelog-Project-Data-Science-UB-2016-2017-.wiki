@@ -23,6 +23,10 @@ A lot of effort was done to extract meaningful data for each image, using the mo
 
 # 2. Task overview and data preparation
 
+In our project we have used a data set available from [NTCIR-12 Conference Dataset](http://research.nii.ac.jp/ntcir/permission/ntcir-12/perm-en-Lifelog.html). The dataset contains information about 3 lifeloggers life recordings for a period of about one month each composed by:
+* **Images:** large collection of wearable camera images (2 images/ minute aprox.).
+* **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.  
+ 
 # 3. Data analysis
 
 # 4. Prediction
