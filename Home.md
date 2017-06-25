@@ -27,9 +27,9 @@ A lot of effort was done to extract meaningful data for each image, using the mo
 
 # 4. Prediction
 
-Classification and prediction techniques are at the core of this project. Our aim is to predict what activity a user is performing and will perform in the future by analysing images. 
+Classification and prediction techniques are at the core of this project. Our aim is to predict which activity a user is performing and will perform in the future by analysing images. 
 
-In our case, we have analysed using YOLO hundreds of images with the final goal to extract tags of things that appear in each image. YOLO doesn’t have a binary answer to our questions (‘Is there a cat in this image?’). Instead, it gives us probabilities: ‘what are the chances that a cat is in this image?’. Thus, at the end, we have an array, X, with as many rows as images we have, and as many columns as tags our YOLO has returned. Each element in the array is the probability that such tag is present in our image, from 0 to 1. Therefore, ‘Apple’ having a 0.3 chance is small evidence that an Apple is present in the image, while ‘Baseball glove’ 0.9 is a strong evidence that such element is within the image. 
+In our case, we have analysed hundreds of images using YOLO with the final goal to extract tags of things that appear in each image. YOLO doesn’t have a binary answer to our questions (‘Is there a cat in this image?’), and instead, it gives us probabilities: ‘what are the chances that a cat is within this image?’. Thus, at the end, we have an array, X, with as many rows as images we have, and as many columns as tags our YOLO has returned. Each element in the array is the probability that such tag is present in our image, from 0 to 1. Therefore, ‘Apple’ having a 0.3 chance is small evidence that an Apple is present in the image, while ‘Baseball glove’ 0.9 is a strong evidence that such element is within the image. 
 
 Our dataset also includes the activity performed by the user in each image, the y vector, and we will use this information to train our classifier and assess the accuracy of the model. 
 
@@ -39,13 +39,13 @@ Our dataset also includes the activity performed by the user in each image, the 
 
 First, we will use only the tags provided by YOLO and some of the most well-known classifiers: K-NN, SVM, Decision Trees and Random Forest.
 
-Merging all data for the three users and performing the training and test (70%-30%), this are the results that we achive:
+Merging all data for the three users and performing the training and test (70%-30%) prediction, these are the results that we achive:
  
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/2.jpg)
 
-We can see that for the same train and test data, Random Forest is the best algorithm and SVM the worst, in terms of score. The accuracy is not higher than 0.6 and in the next part we will tray to improve this result. 
+We can see that for the same train and test data, Random Forest is the best algorithm and SVM the worst, in terms of score. The accuracy is not higher than 0.6 and in the next part we will tray to improve this result by generating more features. 
 
-For the Random Forest classifier, the figure below shows the confusion matrix. 
+For the Random Forest classifier, the figure below shows the confusion matrix: 
 
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/3.jpg)
 
@@ -59,15 +59,17 @@ Results show a little improvement in accuracy:
  
 ### 3. Adding 8-bins RGB for each image
 
-We belive that images can give us more clues about each activity. YOLO gives information about the things that are in a picture, but we also think that by analysing the RGB channels of each image we can help the classifier to perform better. 
-Intuitively, we are telling the classifier how the place where he/she is looks like. By analysing the 8-bins RGB of each image, we are helping the classifier to ‘see’ how his house looks like, how his work place looks like or how his hometown looks like. 
+We belive that images can give us more clues about each activity and new features can be generated. YOLO gives information about the things that are inside a picture, but we also think that by analysing the RGB channels of each image we can help the classifier to perform better. 
 
-Thus, each image was analysed (see folder ‘2.Clean data and add extra features’) and the 8-bins RGB data was added to the X matrix after previously normalizing the values between 0 and 1. 
+Intuitively, what we are trying to do is telling to the classifier how the place where he/she is looks like. By analysing the 8-bins RGB of each image, we are helping the classifier to ‘see’ how his house looks like, how his work place looks like or how his hometown looks like. 
+
+Thus, each image was analysed (see folder ‘2.Clean data and add extra features’) and the 8-bins RGB data were added to the X matrix after previously normalizing the values between 0 and 1. 
 
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/5.jpg)
 
-Now our classifier is able to predict the activity performed by the user with almost 0.8 accuracy. 
-The confusion matrix shows a more clear profile than before:
+Now our classifier is able to predict the activity performed by the user with almost 0.8 accuracy. Big improvement!
+
+The confusion matrix shows a more clear and diagonal profile than before:
 
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/6.jpg)
  
@@ -75,7 +77,7 @@ The confusion matrix shows a more clear profile than before:
 
 Our final try is to add the last activity performed to the features matrix. This is done using two classifiers: First, we predict the activity value of each image, and second, we aggregate for each image the value of the previous activity that the user was doing to the features matrix. Later we apply a second classifier that takes into account the new information added.
 
-Results show an improvement to the global score:
+Results show an improvement to the global score as well as to the confusion matrix:
   
  ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/7.jpg)
 
