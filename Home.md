@@ -33,7 +33,7 @@ In our case, we have analysed using YOLO hundreds of images with the final goal 
 
 Our dataset also includes the activity performed by the user in each image, the y vector, and we will use this information to train our classifier and assess the accuracy of the model. 
 
-![Features matrix](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/1.jpg)
+![Features matrix](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/1.jpg)
 
 ### 1. Raw and simple prediction
 
@@ -41,13 +41,13 @@ First, we will use only the tags provided by YOLO and some of the most well-know
 
 Merging all data for the three users and performing the training and test (70%-30%), this are the results that we achive:
  
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/2.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/2.jpg)
 
 We can see that for the same train and test data, Random Forest is the best algorithm and SVM the worst, in terms of score. The accuracy is not higher than 0.6 and in the next part we will tray to improve this result. 
 
 For the Random Forest classifier, the figure below shows the confusion matrix. 
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/3.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/3.jpg)
 
 ### 2. Adding ‘Home’ and ‘Weekend’ columns
 
@@ -55,7 +55,7 @@ For each image we know the location where the user was place at that time, and w
 
 Results show a little improvement in accuracy:
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/4.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/4.jpg)
  
 ### 3. Adding 8-bins RGB for each image
 
@@ -64,12 +64,12 @@ Intuitively, we are telling the classifier how the place where he/she is looks l
 
 Thus, each image was analysed (see folder ‘2.Clean data and add extra features’) and the 8-bins RGB data was added to the X matrix after previously normalizing the values between 0 and 1. 
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/5.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/5.jpg)
 
 Now our classifier is able to predict the activity performed by the user with almost 0.8 accuracy. 
 The confusion matrix shows a more clear profile than before:
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/6.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/6.jpg)
  
 ### 4. Adding the last activity performed
 
@@ -77,15 +77,15 @@ Our final try is to add the last activity performed to the features matrix. This
 
 Results show an improvement to the global score:
   
- ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/7.jpg)
+ ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/7.jpg)
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/8.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/8.jpg)
 
 Acabar de comentar...!
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/9.jpg)
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/9.jpg)
 
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/4.%20Trainings%20and%20predictions/images/10.jpg) 
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/10.jpg) 
 
 
 # 5. Conclusions
