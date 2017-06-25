@@ -27,7 +27,7 @@ A lot of effort was done to extract meaningful data for each image, using the mo
 
 # 4. Prediction
 
-Classification and prediction techniques are at the core of this project. Our aim is to predict which activity a user is performing and will perform in the future by analysing images. 
+Classification and prediction techniques are at the core of this project. Our aim is to predict which activity a user is performing and will perform in the future by analysing images. All the code developed for this section can be found in the folder '3. Trainings and predictions'. 
 
 In our case, we have analysed hundreds of images using YOLO with the final goal to extract tags of things that appear in each image. YOLO doesn’t have a binary answer to our questions (‘Is there a cat in this image?’), and instead, it gives us probabilities: ‘what are the chances that a cat is within this image?’. Thus, at the end, we have an array, X, with as many rows as images we have, and as many columns as tags our YOLO has returned. Each element in the array is the probability that such tag is present in our image, from 0 to 1. Therefore, ‘Apple’ having a 0.3 chance is small evidence that an Apple is present in the image, while ‘Baseball glove’ 0.9 is a strong evidence that such element is within the image. 
 
