@@ -83,12 +83,6 @@ Results show an improvement to the global score as well as to the confusion matr
 
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/8.jpg)
 
-Acabar de comentar...!
-
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/9.jpg)
-
-![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/10.jpg) 
-
 
 # 5. Conclusions
  
