@@ -24,7 +24,16 @@ A lot of effort was done to extract meaningful data for each image, using the mo
 
 # 2. Task overview and data preparation
 
-In our project we have used a data set available from [NTCIR-12 Conference Dataset](http://research.nii.ac.jp/ntcir/permission/ntcir-12/perm-en-Lifelog.html). The dataset contains information about 3 lifeloggers life recordings for a period of about one month each composed by:
+Lifeloging with us a huge amount of information to study human habits and lifestyle. Following this line of study we have focused our effort on give a response to these qüestions:  
+
+1. How to identify if the different dataloggers are similar in therms of habits and lifestyle?  
+2. How to identify convergences and connections between lifeloggers?
+3. What describe a typical day of our lifeloggers?  
+4. Can lifelogs records help us to describe the habits of each user and make predictions of future actions/activities?
+5. Can modern image descriptors and classifiers give us valuable information in our habit humans study? 
+
+With the porpouse to try to solve this question we have used a data set available from [NTCIR-12 Conference Dataset](http://research.nii.ac.jp/ntcir/permission/ntcir-12/perm-en-Lifelog.html). The dataset contains information about 3 lifeloggers life recordings for a period of about one month each composed by:
+
 * **Images:** large collection of wearable camera images (2 images/ minute aprox.).
 * **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.  
  
