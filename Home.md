@@ -19,6 +19,8 @@ Lifelogging represents a social phenomenon whereby individuals can record their 
 By using software and sensors to generate a permanent, private and unified multimedia record of the totality of an individual’s life experience, lots of information can be extracted and deep and useful outputs can be generated. For this process to work, tons of multimedia data about the lifelogger and the environment of the lifelogger are recorded, cleaned and processed through complex and non-trivial algorithms. 
  
 In this work, we used the data from three lifeloggers under the framework of the NTCIR-12 conference (NII Testbeds and Community for information access Research). The data consisted of images and information related to the activity that the lifelogger was performing, location, day, time, etc. 
+
+![Narrative Clip used in NTCIR-12 data set](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/narrative-clip-woman.jpg)
  
 A lot of effort was done to extract meaningful data for each image, using the most advanced Deep Learning techniques, and for the post-processing steps. Visualization techniques gives insights to understand the lifestyle of each subject, and Machine Learning algorithms provides the tools to predict the activity performed and future behaviour. Finally, we analyse the different applications of such systems and the kind of benefits or drawbacks that can provide to our always changing society. 
 
