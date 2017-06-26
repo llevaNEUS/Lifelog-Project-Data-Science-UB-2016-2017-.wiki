@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/wikiheader.png)  
 # Lifelog project
 ## Advancing the state-of-the-art research in lifelogging as an application of information retrieval
 ### Postgraduate in Data Science and Big Data (UB 2016-2017)
