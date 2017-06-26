@@ -48,6 +48,16 @@ In our case, we decided to use [YOLO 9000](https://pjreddie.com/darknet/yolo/) (
 In different to other similar approches, YOLO algorithms consist to apply a single neural network to the full image that devides the image into regions and predict bounding boxes and probabilities for each region. Finally, these bounding boxes are weighted by the predicted probabilities that can be filtered by a threshold value. 
 
 ![YOLO schema](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/yolo9000.png)
+
+### 2. Computing cost
+
+Despite YOLO has a very good time performace compared with similar detectors, as every neuronal network based algorith has a not despreciable computational cost. During processing we try diferent aproches to minize this computational cost in terms of time because we have more than 88000 images!
+
+* 4 CPU Linux Computer (1 single process): about 20s per image.
+* 4 CPU Linux Computer (4 parallelized processes): about 7s per image.
+* 1 GPU Windows Computer: about 0.17s per image.
+
+Even in the best case thats about 4-5 days to complete the process.
  
 # 3. Data analysis
 
