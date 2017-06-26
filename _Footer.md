@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/wiki_footer.png)
