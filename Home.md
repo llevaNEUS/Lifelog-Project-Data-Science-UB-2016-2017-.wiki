@@ -46,6 +46,8 @@ With the aim to incorporate images content to enrich our data set and to be able
 In our case, we decided to use [YOLO 9000](https://pjreddie.com/darknet/yolo/) (an improved version of previos YOLO libraries) that consist in a pretrained network able to distinguish 9000 diferent objects. 
 
 In different to other similar approches, YOLO algorithms consist to apply a single neural network to the full image that devides the image into regions and predict bounding boxes and probabilities for each region. Finally, these bounding boxes are weighted by the predicted probabilities that can be filtered by a threshold value. 
+
+![YOLO schema](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/yolo9000.png)
  
 # 3. Data analysis
 
