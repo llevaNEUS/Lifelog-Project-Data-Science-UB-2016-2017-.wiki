@@ -36,6 +36,10 @@ With the porpouse to try to solve this question we have used a data set availabl
 
 * **Images:** large collection of wearable camera images (2 images/ minute aprox.).
 * **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.  
+
+###1. Enrich data set with image content information
+
+With the aim to incorporate images content to enrich our data set we have processed the different .jpg files using modern 
  
 # 3. Data analysis
 
