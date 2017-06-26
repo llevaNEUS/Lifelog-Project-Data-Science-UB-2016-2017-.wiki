@@ -39,9 +39,13 @@ With the porpouse to try to solve this question we have used a data set availabl
 * **Images:** large collection of wearable camera images (2 images/ minute aprox.).
 * **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.  
 
-###1. Enrich data set with image content information
+### 1. Enrich data set with image content information
+ 
+With the aim to incorporate images content to enrich our data set and to be able to relacionate them with the activities taged we decided to processed the different .jpg files using modern detector algorithms based on neuronal networks. 
 
-With the aim to incorporate images content to enrich our data set we have processed the different .jpg files using modern 
+In our case, we decided to use [YOLO 9000](https://pjreddie.com/darknet/yolo/) (an improved version of previos YOLO libraries) that consist in a pretrained network able to distinguish 9000 diferent objects. 
+
+In different to other similar approches, YOLO algorithms consist to apply a single neural network to the full image that devides the image into regions and predict bounding boxes and probabilities for each region. Finally, these bounding boxes are weighted by the predicted probabilities that can be filtered by a threshold value. 
  
 # 3. Data analysis
 
