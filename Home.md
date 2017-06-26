@@ -98,8 +98,7 @@ Results show an improvement to the global score as well as to the confusion matr
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/8.jpg)
 
 
-
-## 5. using a different set of data for Training and Testing
+###  5. using a different set of data for Training and Testing
 
 So far, we have used all the data (from all 3 users together) to train and test our classifier, but we wonder if we can train the classifier with a subset of users and check the output results with another user. In the later case, the train and test data is coming from different indivuals and we can see if we can trully predict an activity of somebody new.
 As an example, we have selected User2 as a training data and check the performance using User1 as the testing data. In this case the performance is low, around 30 %
@@ -107,6 +106,6 @@ As an example, we have selected User2 as a training data and check the performan
 ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/3.Trainings%20and%20predictions/images/fig11_mff.png)
 
 
-##  6. Conclusions
+#  5. Conclusions
  
  
