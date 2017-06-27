@@ -37,7 +37,9 @@ Lifeloging with us a huge amount of information to study human habits and lifest
 With the porpouse to try to solve this question we have used a data set available from [NTCIR-12 Conference Dataset](http://research.nii.ac.jp/ntcir/permission/ntcir-12/perm-en-Lifelog.html). The dataset contains information about 3 lifeloggers life recordings for a period of about one month each composed by:
 
 * **Images:** large collection of wearable camera images (2 images/ minute aprox.).
-* **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.  
+* **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.
+
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/dataset_resumen.png)  
 
 ### 1. Enrich data set with image content information
  
@@ -58,6 +60,8 @@ Despite YOLO has a very good time performace compared with similar detectors, as
 * 1 GPU Windows Computer: about 0.17s per image.
 
 Even in the best case thats about 4-5 days to complete the process.
+
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/computational_cost.png)
  
 # 3. Data analysis
 
