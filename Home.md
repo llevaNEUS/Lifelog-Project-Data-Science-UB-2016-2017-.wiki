@@ -56,8 +56,8 @@ In different to other similar approches, YOLO algorithms consist to apply a sing
 Despite YOLO has a very good time performace compared with similar detectors, as every neuronal network based algorith has a not despreciable computational cost. During processing we try diferent aproches to minize this computational cost in terms of time because we have more than 88000 images!
 
 * 4 CPU Linux Computer (1 single process): about 20s per image.
-* 4 CPU Linux Computer (4 parallelized processes): about 7s per image.
-* 1 GPU Windows Computer: about 0.17s per image.
+* 4 CPU Linux Computer (4 parallelized processes): about 6.5s per image.
+* 1 GPU Windows Computer: about 0.13s per image.
 
 Even in the best case thats about 4-5 days to complete the process.
 
