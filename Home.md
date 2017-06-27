@@ -65,6 +65,10 @@ Even in the best case thats about 4-5 days to complete the process.
  
 # 3. Data analysis
 
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/sequence_activities.png)
+
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/junk-food.png)
+
 # 4. Prediction
 
 Classification and prediction techniques are at the core of this project. Our aim is to predict which activity a user is performing and will perform in the future by analysing images. All the code developed for this section can be found in the folder '3. Trainings and predictions'. 
