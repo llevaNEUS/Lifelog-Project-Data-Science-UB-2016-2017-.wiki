@@ -67,7 +67,7 @@ Even in the best case thats about 4-5 days to complete the process.
 
 # ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/sequence_activities.png)
 
-# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/junk-food.png)
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/junk_food.png)
 
 # 4. Prediction
 
