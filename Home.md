@@ -145,5 +145,14 @@ Finally although our final model accuracy is good, is also too generic and does 
 
 - By using only images, it is possible to design a model which allows to predict human activities with the accuracy close to 80%. 
 
+- Unfortunately, the algorithm works well when is personalized and applied to the same person. To extrapolate the algorithm from one user to another is not recommended. 
 
- 
+- YOLO is a state of the art solution. However, Deep Learning tools and algorithms find many barriers to get round and be used widely.
+
+- The data processing and data cleaning is 70% of the success in achieving a good prediction results. 
+
+- The futuristic vision of lifelogs become reality thanks to the innovative technologies
+(e.g. smartwatches,   smart wristbands).
+
+- The lifelogs can find many useful applications, for example: to increase health of the society, to build personal security tools, to  improve human knowledge about themselves.
+
