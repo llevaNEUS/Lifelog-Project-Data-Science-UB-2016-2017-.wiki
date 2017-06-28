@@ -119,26 +119,27 @@ Image 8. The daily schedule of lifelogger life and the sequences of activities -
 Image 9. The daily schedule of lifelogger life and the sequences of activities - User 1
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user3.png)
 
-3. How does look like a lifelogger´s lifestyle and does influence the life quality
+**2.3. How does look like a lifelogger´s lifestyle and does influence the life quality?**
+
 Nowadays, the mass media promotes a fashion on a healthy lifestyle. At grocery store is many products labeled as ecological. Each day, a new type of diet is invented by the experts (gluten-free, vegan diet, without lactose, etc.). A sport gained in importance more than ever. The problem that we wanted to solve was to find the best way to measure the quality of a life and relate it with various lifestyles (if they are) performed by the users. 
 Hence, the dataset contained several information on lifeloggers demographics and its physical aspects: age, gender, weight and height. That data combinations fitted perfectly into BMI calculation. However, what is BMI and how it is related to life quality.
 
 According to World Health Organization, BMI is an acronym of Body Mass Index - is a simple index of weight-for-height that is commonly used to classify underweight, overweight and obesity in adults. It is defined as the weight in kilograms divided by the square of the height in metres (kg/m2). For example, an adult who weighs 70kg and whose height is 1.75m will have a BMI of 22.9.
-BMI= Weight/Height/Height*10000
+**BMI= Weight/Height/Height*10000**
 
 The BMI interpretation and weight classification is interpreted with below ranges:
-Underweight: less than 18.50
-Normal: 18.50-24.99
-Overweight: 25.00-30
-Obese: more than 30.0
+* Underweight: less than 18.50
+* Normal: 18.50-24.99
+* Overweight: 25.00-30
+* Obese: more than 30.0
 
 By calculating BMI for the loggers, we found that User 1 and User 2 are in normal range however User 3 - is overweight. The, the objective of this study was to find which components of the lifelogger´s lifestyle can have an impact on it, and - does it possible to identify that by using logged images?
 
 At the next step, we aggregated activities and the tags/objected recognized by YOLO into four dimensions with dichotomic categories:
-Food: junk food (pizza, hot dogs, cake, donuts, etc.) versus healthy food (broccoli, carrot, banana, apple, etc.)
-Active lifestyle: sport (baseball, skis, etc.) versus sedentary lifestyle (tv, book, laptop, etc.)
-Alcohol consumption: beverage without alcohol (cup, mug, etc.) versus alcohol (a glass of wine)
-Social life: workaholic versus active social life
+* Food: junk food (pizza, hot dogs, cake, donuts, etc.) versus healthy food (broccoli, carrot, banana, apple, etc.),
+* Active lifestyle: sport (baseball, skis, etc.) versus sedentary lifestyle (tv, book, laptop, etc.),
+* Alcohol consumption: beverage without alcohol (cup, mug, etc.) versus alcohol (a glass of wine),
+* Social life: workaholic versus active social life.
 
 Taking as an example the habits of User 3 (high BMI), the consumption of junk food or the alcohol, and sedentary lifestyle may lead to obesity and have significant impact on human life quality.  
 
