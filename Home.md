@@ -112,12 +112,25 @@ The results have been presented on interactive charts. To represent activities´
 
 Image 7. The daily schedule of lifelogger life and the sequences of activities - User 1
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user1.png)
+[Daily Schedule User 1](https://plot.ly/~aneta.marcinkowska/114/activities-by-users-in-percentage/), 
+[Circle Chart User 1](http://public.lightning-viz.org/visualizations/8999361b-245f-433b-9f86-74a8ecd41413/public/)
+
 
 Image 8. The daily schedule of lifelogger life and the sequences of activities - User 1
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user2.png)
+[Daily Schedule User 2](https://plot.ly/~aneta.marcinkowska/116/activities-by-users-in-percentage/
+), 
+[Circle Chart User 2](http://public.lightning-viz.org/visualizations/215fef34-a2b0-4f4f-aaba-d67d8e7dfcf5/public/
+)
+
 
 Image 9. The daily schedule of lifelogger life and the sequences of activities - User 1
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user3.png)
+[Daily Schedule User 3](https://plot.ly/~aneta.marcinkowska/118/activities-by-users-in-percentage/
+), 
+[Circle Chart User 3](http://public.lightning-viz.org/visualizations/a5ad452a-a474-4fc3-a9c8-8347dacc2691/public/
+)
+
 
 **2.3. How does look like a lifelogger´s lifestyle and does influence the life quality?**
 
