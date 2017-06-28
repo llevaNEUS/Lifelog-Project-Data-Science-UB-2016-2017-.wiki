@@ -125,6 +125,7 @@ Nowadays, the mass media promotes a fashion on a healthy lifestyle. At grocery s
 Hence, the dataset contained several information on lifeloggers demographics and its physical aspects: age, gender, weight and height. That data combinations fitted perfectly into BMI calculation. However, what is BMI and how it is related to life quality.
 
 According to World Health Organization, BMI is an acronym of Body Mass Index - is a simple index of weight-for-height that is commonly used to classify underweight, overweight and obesity in adults. It is defined as the weight in kilograms divided by the square of the height in metres (kg/m2). For example, an adult who weighs 70kg and whose height is 1.75m will have a BMI of 22.9.
+
 **BMI= Weight/Height/Height*10000**
 
 The BMI interpretation and weight classification is interpreted with below ranges:
@@ -146,7 +147,7 @@ Taking as an example the habits of User 3 (high BMI), the consumption of junk fo
 Image 10. BMI and lifelogger´s lifestyle
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/BMI.png)
 
-3.4.The everyday life in terms of the mobility
+2.4. The everyday life in terms of the mobility
 
 Image 11. Heatmap of traveling
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/heatmap_travelling_user_weekly.png)
