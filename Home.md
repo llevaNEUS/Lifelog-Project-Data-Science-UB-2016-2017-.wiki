@@ -142,5 +142,8 @@ Finally although our final model accuracy is good, is also too generic and does 
 
 
 #  5. Conclusions
- 
+
+- By using only images, it is possible to design a model which allows to predict human activities with the accuracy close to 80%. 
+
+
  
