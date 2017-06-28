@@ -5,11 +5,11 @@
 
 Project to study and predict human activities related to lifelog data, developed by:
 
+- Albert Comellas
 - Manuel Forcales
 - Aleix Llenas
-- Núria Pujol
 - Aneta Marcinkowska
-- Albert Comellas
+- Núria Pujol
 
 Supervised by Dr. Petia Radeva.
 
