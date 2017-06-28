@@ -20,6 +20,7 @@ By using software and sensors to generate a permanent, private and unified multi
  
 In this work, we used the data from three lifeloggers under the framework of the NTCIR-12 conference (NII Testbeds and Community for information access Research). The data consisted of images and information related to the activity that the lifelogger was performing, location, day, time, etc. 
 
+Image 1. Narrative Clip Cameras used to register the logs
 ![Narrative Clip used in NTCIR-12 data set](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/narrative-clip-woman.jpg)
  
 A lot of effort was done to extract meaningful data for each image, using the most advanced Deep Learning techniques, and for the post-processing steps. Visualization techniques gives insights to understand the lifestyle of each subject, and Machine Learning algorithms provides the tools to predict the activity performed and future behaviour. Finally, we analyse the different applications of such systems and the kind of benefits or drawbacks that can provide to our always changing society. 
@@ -39,7 +40,8 @@ With the porpouse to try to solve this question we have used a data set availabl
 * **Images:** large collection of wearable camera images (2 images/ minute aprox.).
 * **Metadata:** XML files containing basically locations (e.g. Starbucks cafe, home, work) and physical activities (e.g: walking, transport, cycling) related to each image.
 
-# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/dataset_resumen.png)  
+Image 2. Lifelogs data overview
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/lifelogs_dataoverview.png)  
 
 ### 1. Enrich data set with image content information
  
@@ -49,6 +51,7 @@ In our case, we decided to use [YOLO 9000](https://pjreddie.com/darknet/yolo/) (
 
 In different to other similar approches, YOLO algorithms consist to apply a single neural network to the full image that devides the image into regions and predict bounding boxes and probabilities for each region. Finally, these bounding boxes are weighted by the predicted probabilities that can be filtered by a threshold value. 
 
+Image 3. YOLO image processing
 ![YOLO schema](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/yolo9000.png)
 
 ### 2. Computing cost
@@ -61,14 +64,90 @@ Despite YOLO has a very good time performace compared with similar detectors, as
 
 Even in the best case thats about 4-5 days to complete the process.
 
-# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/computational_cost.png)
+Image 3. The lifelogs and images processing
+# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/image_processing_costs.png)
  
-# 3. Data analysis
+**# 3. Data analysis**
 
-# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/sequence_activities.png)
+The main intention of the project was to understand the everyday life of lifeloggers. The exploration of a such widely interpreted subjected needed to have a structurized investigation framework. The second factor that might have an impact on the research capabilities was the available data of lifeloggers casual behaviour. Regarding it, the following problematic questions have been defined:
 
-# ![](https://raw.githubusercontent.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/master/data/wiki/junk_food.png)
+1.Are the lifeloggers connected?
+2.How does look like the normal day in the lives of lifeloggers?
+3.Does the lifelogger´s lifestyle have an impact on their life quality, taking as an example - the quality of health?
 
+The first problem required the exploration of location data and the application of descriptive approaches from the fields of spatial analysis. At this part, the research aimed at finding common locations of the users that would give an insight where the loggers live or where they spend their free time. 
+The second questions takes up a challenge of data reduction considering a timeline of various and meshed activities undertaken by lifeloggers throughout the experiment. This objective relied on analysing the activity´s sequences, the time when an action has started and has ended, and their daily repetitions.
+Moving from exploration field and reaching up to more generic question, the problem of human lifestyle increasingly gains on importance. Everyday, the commercials offer several products to help people to lead a healthy lifestyle. Therefore, the question that appeared is: _“looking only at objects on images, is it possible to get insight into a quality of people's lives?”_
+
+**3.1. Are lifeloggers connected?**
+
+The objective of the location analysis was to identify if the seemingly separate loggers could be whenever and wherever connected. Did their everyday life-paths might have crossed anywhere around the space.
+The lifelogger's dataset contained a text information of more than 100 unique locations visited by users and logged with an image. The location´s information has been assigned to 56.2% of images (N=49391). The location variable includes only names of visited places like home, work, bus no.40 or a place in Shanghai, etc. However, to positionate the places and to present them on the map was need to recode that text values into coordinates. To achieve this purpose, has been used geocoder library. It allowed to search for location through its name in order to return the full address or its parts: a city, a country and coordinates. Regarding data representation and its visualization, the lifeloggers locations have been presented at the city's level in global perspective and - in the details - at Ireland as the most popular locations visited by lifeloggers.
+
+Mostly the users were logged in Dublin (around 80-90% of all locations). Then, we could assumed that it is their hometown or living place. The interesting fact was that the loggers turned out to be travelers. They were identified in the various places around the world. For instance, User 1 has been traveling to UK where he visited London and Manchester. User 2 took much more longer trip and traveled to China (Beijing). The User 3 was exploring Finland and - at most - its capital city - Helsinki.
+
+Image 5. The top locations visited by life loggers
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Top_location.png)
+
+Regarding the frequencies of location's logs, we assumed that deeper exploration of motherland would be an interesting approach to get an overview of the user's daily life. In this analysis, we related multiple locations across Ireland with activities that the users took.
+We claimed that the each location could be aligned to various categories of activities, that would throw some light on unknown places in Ireland.
+
+Image 6. The visited locations in Ireland
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Locations_versus_activities.png)
+
+The most popular location was Dublin. Mainly, User 1 and User 2 were working there, however User 3 mostly was using a mobile or just resting.Looking on the map, two locations brought our attention - Sword and Malahide. At these places, logger 1 was only walking or had a dinner with someone.  Probably, such simple activities would not arouse a curiosity of anyone if not the their placement near the seaside. Sword is the county town with middle age castle and at Malahide the logger can find many restaurants. Together that places can be an interesting escapades option within the suburbs of Dublin.   
+The conducted location analysis exposed that three loggers spend the largest amount of its time at the same city - in Dublin. Therefore, the users might have been connected and even, they could know each other, e.g. User 2 and User three visited relatively often Rathfarnham. The second conclusion regards the city´s characteristic. Apparently, it seems that information about human activities at certain location, can give an insight into unknown place and provide knowledge on it. 	 		
+
+2.2. How does look like a day in everyday life of lifeloggers?
+The everyday life comprises the ways in which people typically act and what they do habitually on a daily basis. Each day people go to work, eat, sleep, if they are studying, they go to school, when they have a free time - they read, watch TV or mee with friends. Therefore, by using the activities logs, we wanted to identify the similarities between various days and find  the pattern of an normal day at a regular week of a life of a lifelogger. 
+The realization of this objective found its difficulty of unstructured data. The achievement of this goal required to:
+Extract date and time of an activity from assigned image ID
+Identify the sequences of activities and when an action is continued and when is interrupted by other activity (e.g. cooking and in the meantime - watching TV)
+Identify what time an activity starts and when it is finished
+Identify how long take a performance of a continued activity 
+
+The dataset contained twenty activities: attending a seminar, biking, cleaning, cooking, driving, having drinks with somebody, having drinks\meal alone, having meal with somebody, meeting, mobile, plane, reading, resting, socializing, shopping, talking, transport, tv, walking, working. The activities´ sequence has been defined for each user and within days. In the next step, the daily schedule has been defined hourly. The action that was considered as a routine activity was an activity that appeared more than 4 times. The amount of “an action” was defined as its duration in minutes. In the daily schedule were presented the activities by an amount of a time that mostly a lifelogger is doing it (time in minutes as an median of all days within hours ranges). 
+
+The results have been presented on interactive charts. To represent activities´ sequences, it was used circle chart (called also chord chart) of Lighting library. The normal day in the life of lifelogger was shown on a bubble chart designed with using Plotly library. The daily life analysis has been done for each of the user, what allows to compare them and find similarities between loggers.
+
+Image 7. The daily schedule of lifelogger life and the sequences of activities - User 1
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user1.png)
+
+Image 8. The daily schedule of lifelogger life and the sequences of activities - User 1
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user2.png)
+
+Image 9. The daily schedule of lifelogger life and the sequences of activities - User 1
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/Daily_schedule_user3.png)
+
+3. How does look like a lifelogger´s lifestyle and does influence the life quality
+Nowadays, the mass media promotes a fashion on a healthy lifestyle. At grocery store is many products labeled as ecological. Each day, a new type of diet is invented by the experts (gluten-free, vegan diet, without lactose, etc.). A sport gained in importance more than ever. The problem that we wanted to solve was to find the best way to measure the quality of a life and relate it with various lifestyles (if they are) performed by the users. 
+Hence, the dataset contained several information on lifeloggers demographics and its physical aspects: age, gender, weight and height. That data combinations fitted perfectly into BMI calculation. However, what is BMI and how it is related to life quality.
+
+According to World Health Organization, BMI is an acronym of Body Mass Index - is a simple index of weight-for-height that is commonly used to classify underweight, overweight and obesity in adults. It is defined as the weight in kilograms divided by the square of the height in metres (kg/m2). For example, an adult who weighs 70kg and whose height is 1.75m will have a BMI of 22.9.
+BMI= Weight/Height/Height*10000
+
+The BMI interpretation and weight classification is interpreted with below ranges:
+Underweight: less than 18.50
+Normal: 18.50-24.99
+Overweight: 25.00-30
+Obese: more than 30.0
+
+By calculating BMI for the loggers, we found that User 1 and User 2 are in normal range however User 3 - is overweight. The, the objective of this study was to find which components of the lifelogger´s lifestyle can have an impact on it, and - does it possible to identify that by using logged images?
+
+At the next step, we aggregated activities and the tags/objected recognized by YOLO into four dimensions with dichotomic categories:
+Food: junk food (pizza, hot dogs, cake, donuts, etc.) versus healthy food (broccoli, carrot, banana, apple, etc.)
+Active lifestyle: sport (baseball, skis, etc.) versus sedentary lifestyle (tv, book, laptop, etc.)
+Alcohol consumption: beverage without alcohol (cup, mug, etc.) versus alcohol (a glass of wine)
+Social life: workaholic versus active social life
+
+Taking as an example the habits of User 3 (high BMI), the consumption of junk food or the alcohol, and sedentary lifestyle may lead to obesity and have significant impact on human life quality.  
+
+Image 10. BMI and lifelogger´s lifestyle
+# ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/BMI.png)
+
+3.4.The everyday life in terms of the mobility
+
+Image 11. Heatmap of traveling
 # ![](https://github.com/llevaNEUS/Lifelog-Project-Data-Science-UB-2016-2017-/blob/master/data/wiki/heatmap_travelling_user_weekly.png)
 
 # 4. Prediction
@@ -145,6 +224,8 @@ Finally although our final model accuracy is good, is also too generic and does 
 
 #  5. Conclusions
 
+The research results allows to identify following conclusions:
+
 - By using only images, it is possible to design a model which allows to predict human activities with the accuracy close to 80%. 
 
 - Unfortunately, the algorithm works well when is personalized and applied to the same person. To extrapolate the algorithm from one user to another is not recommended. 
@@ -157,4 +238,3 @@ Finally although our final model accuracy is good, is also too generic and does 
 (e.g. smartwatches,   smart wristbands).
 
 - The lifelogs can find many useful applications, for example: to increase health of the society, to build personal security tools, to  improve human knowledge about themselves.
-
